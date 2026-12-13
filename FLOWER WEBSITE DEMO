@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bloom & Bliss | Flower Boutique</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #FCEEEF;
+    color: #493333;
+}
+
+/* HEADER */
+
+header {
+    background: #FFFFFF;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 12px #e9cfd0;
+}
+
+.logo {
+    color: #B22222;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #B22222;
+    margin: 10px;
+    font-size: 15px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 520px;
+    background: linear-gradient(
+        rgba(252,238,239,.78),
+        rgba(252,238,239,.78)
+    ),
+    url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1600");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #B22222;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 28px;
+}
+
+.btn {
+    display: inline-block;
+    background: #B22222;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #861919;
+    transform: translateY(-3px);
+}
+
+/* SECTIONS */
+
+section {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 36px;
+    color: #B22222;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    margin-bottom: 35px;
+    color: #795d5d;
+}
+
+/* PRODUCTS */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    padding-bottom: 22px;
+    box-shadow: 0 5px 18px rgba(120,40,40,.10);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #B22222;
+    margin: 17px 0 9px;
+}
+
+.price {
+    font-weight: bold;
+    color: #B22222;
+    margin-bottom: 15px;
+}
+
+/* SPECIAL BANNER */
+
+.special {
+    background: #F5DADD;
+}
+
+.special h2 {
+    color: #B22222;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+/* GALLERY */
+
+.gallery {
+    background: white;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 16px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 14px;
+    transition: .3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* ABOUT */
+
+.about {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #F5DADD;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #B22222;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 1.8;
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="logo">🌹 Bloom & Bliss</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+    <div>
+        <h1>Flowers Made With Love</h1>
+
+        <p>
+            Every flower tells a beautiful story.
+            Make your moments unforgettable.
+        </p>
+
+        <a href="#shop" class="btn">
+            Explore Flowers
+        </a>
+    </div>
+</div>
+
+<!-- SHOP -->
+
+<section id="shop">
+
+    <h2 class="section-title">
+        Our Beautiful Collection 🌷
+    </h2>
+
+    <p class="subtitle">
+        Find the perfect flowers for every special moment.
+    </p>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600" alt="Pink flowers">
+            <h3>Pink Paradise</h3>
+            <p class="price">₹799</p>
+            <a href="#contact" class="btn">Order Now</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?w=600" alt="Rose bouquet">
+            <h3>Rose Romance</h3>
+            <p class="price">₹999</p>
+            <a href="#contact" class="btn">Order Now</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=600" alt="Flower bouquet">
+            <h3>Dreamy Blooms</h3>
+            <p class="price">₹699</p>
+            <a href="#contact" class="btn">Order Now</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=600" alt="Tulips">
+            <h3>Pretty Tulips</h3>
+            <p class="price">₹899</p>
+            <a href="#contact" class="btn">Order Now</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=600" alt="White flowers">
+            <h3>White Elegance</h3>
+            <p class="price">₹1199</p>
+            <a href="#contact" class="btn">Order Now</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=600" alt="Floral arrangement">
+            <h3>Forever Love</h3>
+            <p class="price">₹1499</p>
+            <a href="#contact" class="btn">Order Now</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SPECIAL -->
+
+<section class="special">
+    <h2>Flowers For Every Occasion ❤️</h2>
+
+    <p>
+        Birthdays • Anniversaries • Weddings • Celebrations
+    </p>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+    <h2 class="section-title">
+        Our Flower Gallery 🌸
+    </h2>
+
+    <p class="subtitle">
+        A little collection of beauty and happiness.
+    </p>
+
+    <div class="gallery-grid">
+
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600" alt="Flower arrangement">
+
+        <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?w=600" alt="Rose bouquet">
+
+        <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=600" alt="Fresh flowers">
+
+        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=600" alt="Tulip flowers">
+
+        <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=600" alt="White blooms">
+
+        <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=600" alt="Flower collection">
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="section-title">
+        Our Little Flower Story 🤍
+    </h2>
+
+    <div class="about">
+
+        <p>
+            Welcome to Bloom & Bliss!
+
+            We believe that flowers are more than
+            just beautiful gifts. They are little
+            expressions of love, happiness and care.
+
+            Our dream is to make every special
+            moment more beautiful with flowers.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">
+        Let's Make Someone Smile 💌
+    </h2>
+
+    <p>Have a beautiful bouquet in mind?</p>
+
+    <p>We would love to hear from you!</p>
+
+    <br>
+
+    <a href="mailto:hello@example.com" class="btn">
+        Contact Us
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>🌹 Bloom & Bliss</h2>
+
+    <p>Flowers Made With Love</p>
+
+    <p>© 2026 Bloom & Bliss. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
